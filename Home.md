@@ -1,9 +1,7 @@
 <!DOCTYPE html PUBLIC "-//IETF//DTD HTML 2.0//EN">
 <HTML>
    <HEAD>
-      <TITLE>
-         A Small Hello 
-      </TITLE>
+
    </HEAD>
 <BODY>
    <H1>Carriz BinguTop</H1>
