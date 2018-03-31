@@ -5,6 +5,6 @@
    </HEAD>
 <BODY>
    <H1>Carriz BinguTop</H1>
-   <P>This is very minimal "hello world" HTML document.</P> 
+   <P>This is very minimal "hello world" </P> 
 </BODY>
 </HTML>
